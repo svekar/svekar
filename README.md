@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hei 👋
 
 <!--
 **svekar/svekar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,4 +14,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 🌱 I’m currently learning cloud: Azure and K8S, Go programming
+- Jeg jobber i Digipost, Posten Bring AS.
+- Jeg bruker denne Git-kontoen til eksperimenter og læring 
